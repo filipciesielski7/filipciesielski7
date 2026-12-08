@@ -25,7 +25,7 @@ Bycie po obu stronach zmieniło moje podejście do inżynierii. Pytanie brzmi ni
 ![Kubernetes](https://img.shields.io/static/v1?style=for-the-badge&message=Kubernetes&color=326CE5&logo=Kubernetes&logoColor=FFFFFF&label=)
 ![Serverless](https://img.shields.io/static/v1?style=for-the-badge&message=Serverless&color=FD5750&logo=Serverless&logoColor=FFFFFF&label=)
 
-🔁 **CI/CD**
+🔁 **CI/CD & DevSecOps**
 
 ![Jenkins](https://img.shields.io/static/v1?style=for-the-badge&message=Jenkins&color=D24939&logo=Jenkins&logoColor=FFFFFF&label=)
 ![GitHub Actions](https://img.shields.io/static/v1?style=for-the-badge&message=GitHub+Actions&color=2088FF&logo=GitHub+Actions&logoColor=FFFFFF&label=)
@@ -46,7 +46,7 @@ Bycie po obu stronach zmieniło moje podejście do inżynierii. Pytanie brzmi ni
 
 ### Wykształcenie i certyfikaty
 
-- 🎓 Inżynier i magister informatyki, Politechnika Poznańska. Praca magisterska na temat optymalizacji rozwiązań AWS dla dużych aplikacji internetowych.
+- 🎓 Inżynier informatyki (Politechnika Poznańska) oraz magister informatyki. Praca magisterska na temat optymalizacji rozwiązań AWS dla dużych aplikacji internetowych.
 - 📜 Certyfikat GitHub Actions
 - 🌍 Polski 🇵🇱, angielski 🇬🇧, niemiecki C1 (DSD II) 🇩🇪
 

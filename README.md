@@ -25,7 +25,7 @@ Being on both sides changed how I engineer. The question isn't only _"can we bui
 ![Kubernetes](https://img.shields.io/static/v1?style=for-the-badge&message=Kubernetes&color=326CE5&logo=Kubernetes&logoColor=FFFFFF&label=)
 ![Serverless](https://img.shields.io/static/v1?style=for-the-badge&message=Serverless&color=FD5750&logo=Serverless&logoColor=FFFFFF&label=)
 
-🔁 **CI/CD**
+🔁 **CI/CD & DevSecOps**
 
 ![Jenkins](https://img.shields.io/static/v1?style=for-the-badge&message=Jenkins&color=D24939&logo=Jenkins&logoColor=FFFFFF&label=)
 ![GitHub Actions](https://img.shields.io/static/v1?style=for-the-badge&message=GitHub+Actions&color=2088FF&logo=GitHub+Actions&logoColor=FFFFFF&label=)
@@ -46,7 +46,7 @@ Being on both sides changed how I engineer. The question isn't only _"can we bui
 
 ### Education & certificates
 
-- 🎓 BEng and MEng in Computer Science, Poznan University of Technology. Master's thesis on optimising AWS solutions for large web applications.
+- 🎓 BEng in Computer Science (Poznan University of Technology) and MEng in Computer Science. Master's thesis on optimising AWS solutions for large web applications.
 - 📜 GitHub Actions certified
 - 🌍 Polish 🇵🇱, English 🇬🇧, German C1 (DSD II) 🇩🇪
 
