@@ -55,7 +55,7 @@ Being on both sides changed how I engineer. The question isn't only _"can we bui
 💬 Interested in AI, cloud or startups? Let's talk.
 
 - ✍ You can find my CV on <a href="https://www.linkedin.com/in/filip-ciesielski/"><img alt="LinkedIn" src="https://img.shields.io/badge/Linkedin%20-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/></a>
-- 📫 Write to [filip.ciesielski@protonmail.com](mailto:filip.ciesielski@protonmail.com?subject=[GitHub]%20Source%20Han%20Sans) or call [+48 seven90 six08 one98](tel:790608198)
+- 📫 Write to [filip.ciesielski@protonmail.com](mailto:filip.ciesielski@protonmail.com?subject=[GitHub]%20Source%20Han%20Sans)
 
 <!--
 **filipciesielski7/filipciesielski7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

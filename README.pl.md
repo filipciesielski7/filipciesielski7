@@ -55,7 +55,7 @@ Bycie po obu stronach zmieniło moje podejście do inżynierii. Pytanie brzmi ni
 💬 Interesujesz się AI, chmurą lub startupami? Porozmawiajmy.
 
 - ✍ Moje CV odnaleźć można na <a href="https://www.linkedin.com/in/filip-ciesielski/"><img alt="LinkedIn" src="https://img.shields.io/badge/Linkedin%20-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/></a>
-- 📫 Napisz na [filip.ciesielski@protonmail.com](mailto:filip.ciesielski@protonmail.com?subject=[GitHub]%20Source%20Han%20Sans) lub zadzwoń [+48 siedem90 sześć08 jeden98](tel:790608198)
+- 📫 Napisz na [filip.ciesielski@protonmail.com](mailto:filip.ciesielski@protonmail.com?subject=[GitHub]%20Source%20Han%20Sans)
 
 <!--
 **filipciesielski7/filipciesielski7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
